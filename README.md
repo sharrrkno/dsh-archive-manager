@@ -1,6 +1,6 @@
 # dsh-archive-manager
 
-[DSH（DeepSeek Harness）](https://github.com/deepseek-ai) 的**会话管理器**插件：在左侧面板加一行「会话管理」，按工作区分组列出全部会话，支持多选归档、恢复与永久删除。
+DSH（DeepSeek Harness）的**会话管理器**插件：在左侧面板加一行「会话管理」，按工作区分组列出全部会话，支持多选归档、恢复与永久删除。
 
 > Session manager panel for DSH — list every session grouped by workspace, then archive, restore or permanently delete them in one place.
 
@@ -45,7 +45,16 @@ DSH 0.2.x 的会话菜单只有「归档会话」：归档只是把行从列表�
 
 ## 安装
 
-### 从源码打包（推荐）
+### 方式一：下载 Release（最省事）
+
+到 [Releases](https://github.com/sharrrkno/dsh-archive-manager/releases/latest) 下载 `dsh-archive-manager-0.4.2.tgz`，然后在 DSH 的「插件」页从本地安装，或让 agent 调用 `plugin_manager`：
+
+```
+remove_bundle  dsh-archive-manager          # 升级时先移除旧包
+install_bundle file:<tgz 的绝对路径>
+```
+
+### 方式二：从源码打包
 
 ```sh
 git clone https://github.com/sharrrkno/dsh-archive-manager.git
@@ -53,12 +62,7 @@ cd dsh-archive-manager
 npm pack --pack-destination .
 ```
 
-得到 `dsh-archive-manager-0.4.2.tgz` 后，在 DSH 的「插件」页从本地安装，或让 agent 调用 `plugin_manager`：
-
-```
-remove_bundle  dsh-archive-manager          # 升级时先移除旧包
-install_bundle file:<tgz 的绝对路径>
-```
+得到的 `dsh-archive-manager-0.4.2.tgz` 用同样的方式安装。
 
 注意：
 
