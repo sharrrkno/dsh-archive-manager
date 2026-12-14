@@ -1,0 +1,6 @@
+# dsh-archive-manager — one host row: the Remote dispatch service the client half talks to.
+# It serves list / delete / restore over this package's typert contract; no HTTP routes,
+# no tools, no prompt text, no session events.
+- insert:
+    - id: archive-manager
+      name: dsh-archive-manager
